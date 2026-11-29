@@ -11,7 +11,7 @@ it to the centre of a hexagon, release it, and return to the start — against a
 
 - **Competition:** e-Yantra Robotics Competition (eYRC) 2026-27, IIT Bombay
 - **Theme:** Theme 2 — "Hola the Explorer"
-- **Team:** eYRC #6982 — Team leader: Vedas Rasmal
+- **Team:** eYRC #6982
 - **Stage:** Stage 1, Tasks 0–3 (Sep–Nov 2026)
 - **Stack:** ROS 2 Humble, Python, OpenCV, A* planning, MuJoCo, Ubuntu 22.04
 
@@ -324,8 +324,8 @@ eyrc-hola-the-explorer/
 ```
 
 Deliverables per submission: the planner and follower Python files, ROS bag
-recordings, and an unlisted run video, submitted through the e-Yantra portal by the
-team leader (best attempt counts).
+recordings, and an unlisted run video, submitted through the e-Yantra portal
+(best attempt counts).
 
 ## License
 
